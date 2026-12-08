@@ -21,7 +21,8 @@ abstract: >-
 authors:
   - given-names: Yuki
     family-names: Obuchi
-version: 1.0.0
+version: 1.0.1
+doi: 10.5281/zenodo.24970479
 date-released: 2026-12-08
 repository-code: "https://github.com/ObuchiYuki/permutation-graph-pebbling"
 url: "https://github.com/ObuchiYuki/permutation-graph-pebbling"
@@ -35,3 +36,7 @@ keywords:
   - permutation graphs
   - random permutation
   - lower bounds
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24970479
+    description: Concept DOI (all versions)

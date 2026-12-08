@@ -3,9 +3,11 @@
 **For a uniformly random permutation π of n elements, with probability 1 − O(1/n), every complete sequential black-white pebbling of the permutation graph of π in space at most s takes time at least max(c·n²/(s·log₂(en/s)), 2n), for all 2 ≤ s ≤ n simultaneously (c > 0 an absolute constant). This is an asymptotic statement; it differs from the form n²/s of the Lengauer–Tarjan conjecture by a logarithmic factor, and the conjecture itself remains open.**
 
 [![verify](https://github.com/ObuchiYuki/permutation-graph-pebbling/actions/workflows/verify.yml/badge.svg)](https://github.com/ObuchiYuki/permutation-graph-pebbling/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24970479.svg)](https://doi.org/10.5281/zenodo.24970479)
 
 **Author:** Yuki Obuchi  
 **First published:** 2026-12-08  
+**DOI:** [10.5281/zenodo.24970479](https://doi.org/10.5281/zenodo.24970479) (all versions)  
 **Status:** research note (not peer-reviewed). The proofs are on paper only ([PROOF.md](PROOF.md)); there is no Lean formalization. A standard-library script ([verify.py](verify.py)) checks small instances and the arithmetic of the note.
 
 ## The model
@@ -113,7 +115,7 @@ python3 verify.py --deep   # about 13 minutes; adds n = 5 in every space and all
 
 Use GitHub's "Cite this repository" button, or see [CITATION.cff](CITATION.cff).
 
-> Yuki Obuchi. *An Asymptotic Time–Space Lower Bound for Black-White Pebbling of Random Permutation Graphs (a Logarithmic Factor Remains; the Lengauer–Tarjan Conjecture Itself Remains Open).* Research note, 2026. https://github.com/ObuchiYuki/permutation-graph-pebbling
+> Yuki Obuchi. *An Asymptotic Time–Space Lower Bound for Black-White Pebbling of Random Permutation Graphs (a Logarithmic Factor Remains; the Lengauer–Tarjan Conjecture Itself Remains Open).* Research note, 2026. Zenodo. https://doi.org/10.5281/zenodo.24970479. https://github.com/ObuchiYuki/permutation-graph-pebbling
 
 ## Acknowledgments
 
