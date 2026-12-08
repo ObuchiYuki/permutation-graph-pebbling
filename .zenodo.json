@@ -1,0 +1,42 @@
+{
+  "title": "An Asymptotic Time-Space Lower Bound for Black-White Pebbling of Random Permutation Graphs (a Logarithmic Factor Remains; the Lengauer-Tarjan Conjecture Itself Remains Open)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>For a uniformly random permutation &pi; of n elements, with probability 1 &minus; O(1/n), every complete sequential black-white pebbling of the permutation graph of &pi; in space at most s takes time at least max(c&middot;n<sup>2</sup>/(s&middot;log<sub>2</sub>(en/s)), 2n), for all 2 &le; s &le; n simultaneously, where c &gt; 0 is an absolute constant. The statement is asymptotic: the constant is small, and for small n the bound does not exceed 2n. The bound is larger than the n<sup>2</sup>/s<sup>2</sup> form that follows from the cumulative-space bound of Alwen, de Rezende, Nordstr&ouml;m and Vinyals (ITCS 2017) when s grows faster than log n. A logarithmic factor remains compared with the form n<sup>2</sup>/s of the conjecture of Lengauer and Tarjan (1982); the conjecture itself remains open, and no explicit family of permutations is obtained. The framework used cannot remove the logarithmic factor in a wide range of s. The proof is elementary. Developed with AI assistance and checked by AI models of two families; not peer-reviewed; no Lean formalization.</p>",
+  "creators": [
+    {
+      "name": "Obuchi, Yuki"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "pebbling",
+    "black-white pebble game",
+    "time-space trade-off",
+    "permutation graphs",
+    "random permutation",
+    "lower bounds"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1145/322344.322354",
+      "relation": "cites",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.4230/LIPIcs.ITCS.2017.38",
+      "relation": "cites",
+      "scheme": "doi",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "https://github.com/ObuchiYuki/permutation-graph-pebbling",
+      "relation": "isSupplementedBy",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ],
+  "version": "1.0.0"
+}

@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this result, please cite it as below."
+type: software
+title: "An Asymptotic Time-Space Lower Bound for Black-White Pebbling of Random Permutation Graphs (a Logarithmic Factor Remains; the Lengauer-Tarjan Conjecture Itself Remains Open)"
+abstract: >-
+  For a uniformly random permutation pi of n elements, with probability
+  1 - O(1/n), every complete sequential black-white pebbling of the
+  permutation graph of pi in space at most s takes time at least
+  max(c n^2/(s log2(en/s)), 2n), for all 2 <= s <= n simultaneously, where
+  c > 0 is an absolute constant. The statement is asymptotic: the constant
+  is small, and for small n the bound does not exceed 2n. It is larger than
+  the n^2/s^2 form that follows from the cumulative-space bound of Alwen,
+  de Rezende, Nordstrom and Vinyals when s grows faster than log n. A
+  logarithmic factor remains compared with the form n^2/s of the conjecture
+  of Lengauer and Tarjan (1982); the conjecture itself remains open, and no
+  explicit family of permutations is obtained. The framework used cannot
+  remove the logarithmic factor in a wide range of s. The proof is
+  elementary (a window lemma and a union bound). Developed with AI
+  assistance and checked by AI models of two families; not peer-reviewed;
+  no Lean formalization.
+authors:
+  - given-names: Yuki
+    family-names: Obuchi
+version: 1.0.0
+date-released: 2026-12-08
+repository-code: "https://github.com/ObuchiYuki/permutation-graph-pebbling"
+url: "https://github.com/ObuchiYuki/permutation-graph-pebbling"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - pebbling
+  - black-white pebble game
+  - time-space trade-off
+  - permutation graphs
+  - random permutation
+  - lower bounds

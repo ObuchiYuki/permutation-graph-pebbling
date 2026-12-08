@@ -1,0 +1,38 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={An Asymptotic Time-Space Lower Bound for Black-White Pebbling of Random Permutation Graphs (a Logarithmic Factor Remains; the Lengauer-Tarjan Conjecture Itself Remains Open)},
+  pdfauthor={Yuki Obuchi},
+  pdfsubject={Time-space lower bound for black-white pebbling of permutation graphs under a uniformly random permutation},
+  pdfkeywords={pebbling, black-white pebble game, time-space trade-off, permutation graphs, random permutation, lower bounds},
+  pdfcreator={LaTeX},
+}
+\title{An Asymptotic Time--Space Lower Bound for Black-White Pebbling of Random Permutation Graphs\\[2pt] \large (a Logarithmic Factor Remains; the Lengauer--Tarjan Conjecture Itself Remains Open)}
+\author{Yuki Obuchi}
+\date{Research note, first published 2026-12-08\\ \small \url{https://github.com/ObuchiYuki/permutation-graph-pebbling}}
+\begin{document}
+\maketitle
+\begin{abstract}
+A permutation graph on $n$ elements consists of an input path and an output path with $n$ vertices each, joined by $n$ cross edges given by a permutation $\pi$. Lengauer and Tarjan (1982) showed that every permutation graph can be pebbled with black pebbles in space $S$ and time at most $N^2/(S-1)+N$, and that with black and white pebbles the bit-reversal graph has a trade-off of the form $T=\Theta(N^2/S^2+N)$. They conjectured that there are permutations for which the trade-off for black and white pebbles has the same form as for black pebbles, $ST=\Theta(N^2)$; this is Open Problem~4 in a survey draft of Nordstr\"om. For random permutation graphs, Alwen, de Rezende, Nordstr\"om and Vinyals (ITCS 2017) proved a cumulative-space bound that yields time of order at least $n^2/s^2$ in space $s$.
+
+We record an asymptotic lower bound for a permutation chosen uniformly at random: there is an absolute constant $c>0$ such that, with probability $1-O(1/n)$, every complete sequential black-white pebbling of the permutation graph of $\pi$ in space at most $s$ takes time at least $\max(c\,n^2/(s\log_2(en/s)),\,2n)$, for all integers $2\le s\le n$ simultaneously. The bound is larger than the $n^2/s^2$ form when $s$ grows faster than $\log n$. A logarithmic factor remains: the bound differs from the form $n^2/s$ of the conjecture by the factor $\log_2(en/s)$ and a constant. The conjecture itself remains open; the result is non-constructive and gives no explicit family of permutations. The statement is asymptotic: the constant is small, and for small $n$ the bound does not exceed the elementary bound $2n$. We also show that the logarithmic factor cannot be removed within the framework used here, for a wide range of $s$. The proof is elementary. The results were developed with AI assistance and checked by AI models of two families; no human has reviewed the proofs, and this note has not been peer-reviewed.
+\end{abstract}
+
+\input{body.tex}
+
+\section*{Verification}
+There is no Lean formalization; the proofs are on paper only. The statement and proof of Theorem~1 and the lemmas it uses were checked from scratch by AI models of the same family as the model that derived them and of a different family (Gemini by Google); the English text was then checked once more by each family. The repository contains \texttt{verify.py}, a script (Python standard library only) that checks small instances (exhaustive optimal pebblings of all permutation graphs with $n\le 5$ in small spaces, the window lemma on all windows, Corollary~2.3 against the exhaustive optimum, the example of Section~1.2) and the arithmetic of the note (the values of $e_0(n,s)$ and of Remark~1.3, and the elementary inequalities used in the proofs). It does not check Theorem~1, which is asymptotic.
+
+\section*{Acknowledgments}
+The argument was found, and its proofs, this text and the verifier were drafted and checked, with the help of AI assistants (Claude by Anthropic; Gemini by Google for the cross-family checks). No human has reviewed the mathematics.
+
+\input{refs.tex}
+
+\vfill
+\noindent\small This note is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). The accompanying code is MIT-licensed.
+\end{document}
